@@ -9,7 +9,10 @@
 
 
 ## ADS circuit diagram
+<img width="3803" height="3020" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (8)" src="https://github.com/user-attachments/assets/b0ba089a-fae3-4226-849a-5e810598ee82" />
 
 ## output waveforms
+<img width="3451" height="2713" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (9)" src="https://github.com/user-attachments/assets/5d362096-89ee-4753-a950-24a899fd9793" />
 
 ## result
+<img width="3706" height="1646" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (10)" src="https://github.com/user-attachments/assets/57fc186e-14e0-4c13-bf05-f4f443558da3" />
