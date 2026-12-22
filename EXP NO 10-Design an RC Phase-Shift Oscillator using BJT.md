@@ -8,10 +8,11 @@
 <img width="540" height="138" alt="image" src="https://github.com/user-attachments/assets/37828781-c043-496d-9cbf-caafe7d24c44" />
 
 
-## tabulation
-
+## Circuit diagram
+<img width="3848" height="2713" alt="WhatsApp Image 2026-12-22 at 12 25 46 PM (13)" src="https://github.com/user-attachments/assets/2bdb3009-564c-41ed-898e-bcf9e4203742" />
+<img width="3491" height="2632" alt="WhatsApp Image 2026-12-22 at 12 25 46 PM (14)" src="https://github.com/user-attachments/assets/39e6cade-ec23-48e9-84ad-36d3ce227858" />
 ## output graph sheet
-
-## calculation
+<img width="3803" height="2532" alt="WhatsApp Image 2026-12-22 at 12 25 46 PM (15)" src="https://github.com/user-attachments/assets/daeb1413-2590-4f45-bbf9-4272e2c99717" />
 
 ## result
+<img width="1311" height="1580" alt="image" src="https://github.com/user-attachments/assets/27dacbc7-5dfa-4d27-8b0b-5adf11d9cc00" />
