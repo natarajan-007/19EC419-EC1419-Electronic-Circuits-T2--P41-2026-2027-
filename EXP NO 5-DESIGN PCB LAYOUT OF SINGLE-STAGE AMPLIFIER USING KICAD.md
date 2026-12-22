@@ -10,6 +10,10 @@
 
 ## Kicad circuit diagram
 
-## output waveform
+<img width="4028" height="2411" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (2)" src="https://github.com/user-attachments/assets/86933b8d-6656-4d8c-a113-e3f335b63463" />
+<img width="3505" height="2791" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (1)" src="https://github.com/user-attachments/assets/4a877708-fe0e-422b-929b-82822eb0e537" />
 
+## output waveform
+<img width="4032" height="3024" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (3)" src="https://github.com/user-attachments/assets/a35768c2-48af-41c1-a542-ece404e9bda7" />
 ## result
+<img width="3962" height="1499" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (4)" src="https://github.com/user-attachments/assets/8c77c136-91c7-44c4-808a-3fbf183ab64d" />
