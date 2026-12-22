@@ -8,7 +8,11 @@
 
 
 ## Tabulation
+<img width="2447" height="4028" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (16)" src="https://github.com/user-attachments/assets/91c32d46-521a-44d0-9d3a-6963066805c2" />
+<img width="3021" height="2351" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (17)" src="https://github.com/user-attachments/assets/4a77abb7-454c-4410-8644-2968354d16a1" />
 
 ## attach semilog graph
+<img width="2447" height="4028" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (16)" src="https://github.com/user-attachments/assets/daa75d46-e408-47e8-91b3-49c98e282976" />
 
 ## result
+<img width="3968" height="2001" alt="WhatsApp Image 2026-12-22 at 12 25 47 PM (18)" src="https://github.com/user-attachments/assets/76b4ad5e-5efb-4dfd-93e3-123543de94c7" />
